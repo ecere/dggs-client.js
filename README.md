@@ -21,8 +21,8 @@ together with vector tile layers from https://tiles.versatiles.org, using deck.g
 - Install [DGGAL High Vibes](https://github.com/ecere/dgg-vibes) ([`pip install dgg-vibes`](https://pypi.org/project/dgg-vibes/))
 
 - Run [`setup.sh`](setup.sh), or manually run:
-   - `duckdb -unsigned -f sql/build_canada.sql`
-   - `duckdb -unsigned -f sql/import_canada.sql`
+   - `duckdb -unsigned -f sql/build_canada.sql` (use `build_canada.windows.sql` on Windows)
+   - `duckdb -unsigned -f sql/import_canada.sql`  (use `import_canada.windows.sql` on Windows)
    - `dgg-serve --data-root data --port 8080 &`
    - `python3 -m http.server 8000 --bind 127.0.0.1`
 - Open http://127.0.0.1:8000 in a Web browser
