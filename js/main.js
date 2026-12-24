@@ -268,7 +268,6 @@ if (citiesEl) {
   for (const [name, dest] of Object.entries(CITY_PRESETS)) {
     const btn = document.createElement('button');
     btn.textContent = name;
-    btn.addEventListener('click', () => camController.flyTo(dest));
     citiesEl.appendChild(btn);
   }
 }
