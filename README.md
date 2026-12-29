@@ -9,12 +9,12 @@
 This demonstration client accesses [DGGS-UBJSON](https://docs.ogc.org/is/21-038r1/21-038r1.html#rc_data-ubjson) data packets from the [DGGAL High Vibes `dgg-serve`](https://github.com/ecere/dgg-vibes)
 [OGC API - DGGS](https://docs.ogc.org/is/21-038r1/21-038r1.html) Server.
 The density of buildings and places in Canada is computed with DuckDB from Overture Maps data and imported into a
-DGGS-UBJSON Data Store with the [DGGAL DuckDB extension](https://github.com/ecere/dggal.duckdb). The JavaScript client renders the results as extruded hexagons,
+DGGS-UBJSON Data Store with the [DGGAL DuckDB extension](https://github.com/ecere/dgduck). The JavaScript client renders the results as extruded hexagons,
 together with vector tile layers from https://tiles.versatiles.org, using deck.gl and WebGL 2.
 
 ## Running the demonstration
 
-- Build the [DGGAL High Vibes DGGS-UBJSON Store DuckDB extension](https://github.com/ecere/dggal.duckdb)
+- Build the [DGGAL High Vibes DGGS-UBJSON Store DuckDB extension](https://github.com/ecere/dgduck)
 
 - Symlink the `build/` directory in this directory so that it can be loaded from `build/release/dggal_store.duckdb_extension`
 
